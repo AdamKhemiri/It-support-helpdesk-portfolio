@@ -39,4 +39,4 @@ User regained network access; browsing and work apps functioning.
 - If the same port continues to fail, escalate to network team (possible port flapping).
 
 ## Related Runbook
-- ../../RunBooks/01_network_no_internet.md
+- [Network connectivity runbook](../../RunBooks/01_network_no_internet.md)

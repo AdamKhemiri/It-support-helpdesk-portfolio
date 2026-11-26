@@ -41,4 +41,4 @@ Connectivity restored; user confirmed normal browsing and app access.
 - Document update KB/version if available for tracking/escalation.
 
 ## Related Runbook
-- ../../RunBooks/01_network_no_internet.md
+- [Network connectivity runbook](../../RunBooks/01_network_no_internet.md)

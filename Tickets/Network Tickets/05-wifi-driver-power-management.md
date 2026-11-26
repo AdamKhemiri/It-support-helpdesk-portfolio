@@ -39,4 +39,4 @@ If it returns:
 - Escalate for deeper WLAN/interference analysis
 
 ## Related Runbook
-- ../../RunBooks/02_intermittent_wifi.md
+- [Intermittent Wi-Fi runbook](../../RunBooks/02_intermittent_wifi.md)

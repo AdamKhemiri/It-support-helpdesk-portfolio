@@ -45,4 +45,4 @@ If recurring:
 - Check whether VPN or security tooling is affecting DNS resolution
 
 ## Related Runbook
-- ../../RunBooks/01_network_no_internet.md
+- [Network connectivity runbook](../../RunBooks/01_network_no_internet.md)

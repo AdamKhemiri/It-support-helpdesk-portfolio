@@ -40,4 +40,4 @@ User completed a 10–15 minute Teams call without audio drops.
 - If multiple users report the same area issue, escalate for AP placement/channel review.
 
 ## Related Runbook
-- ../../RunBooks/02_intermittent_wifi.md
+- [Intermittent Wi-Fi runbook](../../RunBooks/02_intermittent_wifi.md)

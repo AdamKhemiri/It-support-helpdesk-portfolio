@@ -39,4 +39,4 @@ User confirmed printing works and printer status shows Online.
 - If multiple users become affected, treat as printer/network issue and escalate.
 
 ## Related Runbook
-- ../../RunBooks/03-printer-offline.md
+- [Printer troubleshooting runbook](../../RunBooks/03-printer-offline.md)

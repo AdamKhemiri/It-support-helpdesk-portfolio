@@ -41,4 +41,4 @@ If it returns:
 - Check VPN/security software conflicts and escalate if needed
 
 ## Related Runbook
-- ../../RunBooks/01_network_no_internet.md
+- [Network connectivity runbook](../../RunBooks/01_network_no_internet.md)
